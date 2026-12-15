@@ -2,7 +2,16 @@
 
 <img width="356" height="253" alt="Screenshot2026-12-0311 40 21AM" src="https://github.com/user-attachments/assets/f11036be-4deb-4503-aac2-f1252770c10f" />
 
-DEMO ---> https://colab.research.google.com/drive/15AvXXU0yPaTEaGAbBd9AZg72cl0qkumW?usp=sharing
+**Demo (.zip):** https://github.com/Nihu-Wihu/Empowering-Data/archive/refs/heads/main.zip
+
+### How to Run the Demo
+1. Download and unzip the project using the **Demo** link above.
+2. Open a terminal inside the unzipped `Empowering-Data-main` folder.
+3. Install the required libraries and run the script:
+   ```bash
+   pip install -r requirements.txt
+   python main.py
+   ```
 
 A data storytelling project using Python, `pandas`, and `matplotlib` to explore how women's secondary and higher education connects to personal healthcare decision-making power in India (compared globally and with Nigeria) from 2000 to the present.
 
