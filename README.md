@@ -2,7 +2,7 @@
 
 <img width="356" height="253" alt="Screenshot2026-12-0311 40 21AM" src="https://github.com/user-attachments/assets/f11036be-4deb-4503-aac2-f1252770c10f" />
 
-**Demo (.zip):** https://github.com/Nihu-Wihu/Empowering-Data/archive/refs/heads/main.zip
+**Demo (.zip):** https://nihu-wihu.github.io/Empowering-Data/
 
 ### How to Run the Demo
 1. Download and unzip the project using the **Demo** link above.
